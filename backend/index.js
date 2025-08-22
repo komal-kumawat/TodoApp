@@ -9,7 +9,7 @@ app.use(cors({
 }));
 
 // Connect to MongoDB
-mongoose.connect("mongodb+srv://komalK:komal%40123@atlascluster.fukzabb.mongodb.net/todoDB")
+mongoose.connect(MONGO_URL)
 .then(() => console.log("✅ Connected to MongoDB"))
 .catch(err => console.error("❌ MongoDB connection error:", err));
 
